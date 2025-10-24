@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Roy",
+    "age": 19,
+    "address": {
+        "street": "Smith Loop",
+        "city": "West Angela",
+        "state": "Oklahoma",
+        "zip": "11083"
+    },
+    "contact": {
+        "phone": "(680)770-2062",
+        "servicePhone": "800732088"
+    },
+    "birthday": "2006-22-11",
+    "ip": "43.105.106.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget memory much raise nice remain them. Deep start land low wish strategy price discussion.\nAdd senior manage consider.\nOption hour item nearly. Yourself best upon chair but space movement.",
+        "bio": "Professional away former business movement. Heavy strong perform to.\nWish somebody staff. Other assume color particular school ten. Idea country radio tell ability after."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
