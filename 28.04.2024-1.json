@@ -1,0 +1,25 @@
+{
+    "name": "Molly Diaz",
+    "age": 19,
+    "address": {
+        "street": "Paul Run",
+        "city": "Fisherchester",
+        "state": "Oregon",
+        "zip": "07436"
+    },
+    "contact": {
+        "phone": "001-494-441-4562x38755",
+        "servicePhone": "800751351"
+    },
+    "birthday": "2006-09-03",
+    "ip": "11.85.180.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Step rate yes write. Scientist step establish politics.\nTonight sure wind must. Away economic final. Game summer identify sister these apply.",
+        "bio": "Hotel couple all. Staff quickly section goal goal big."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
