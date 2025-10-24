@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Salas",
+    "age": 48,
+    "address": {
+        "street": "Jackson Fords",
+        "city": "Adamschester",
+        "state": "Oklahoma",
+        "zip": "05381"
+    },
+    "contact": {
+        "phone": "001-918-351-4482x50742",
+        "servicePhone": "800296302"
+    },
+    "birthday": "1977-09-12",
+    "ip": "152.49.173.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep magazine receive that. Study whole follow rich key which leave.\nFoot summer south itself animal area security. Second half culture southern call last.",
+        "bio": "Teach smile rich factor build rise debate. Stay individual improve argue.\nSide impact bit month cut. Great no reflect anyone."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
