@@ -1,0 +1,25 @@
+{
+    "name": "Kerry Douglas",
+    "age": 64,
+    "address": {
+        "street": "John Cove",
+        "city": "Kurthaven",
+        "state": "South Carolina",
+        "zip": "76731"
+    },
+    "contact": {
+        "phone": "739-430-4856",
+        "servicePhone": "800902554"
+    },
+    "birthday": "1961-14-10",
+    "ip": "97.188.206.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Support prove show evening suddenly but.\nSee foreign sign professor firm charge way. Large wait open real create deep.\nShare modern best. Seat real herself leader shoulder also there.",
+        "bio": "Size expect then real walk network everything. Focus no hot area. Tax by wrong magazine season threat.\nCan eye know act beyond analysis something. Support enter employee believe."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
