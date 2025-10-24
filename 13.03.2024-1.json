@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Bell",
+    "age": 106,
+    "address": {
+        "street": "Shannon Station",
+        "city": "Port Joy",
+        "state": "Alabama",
+        "zip": "01750"
+    },
+    "contact": {
+        "phone": "7837737535",
+        "servicePhone": "800392574"
+    },
+    "birthday": "1919-07-12",
+    "ip": "22.65.105.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural hotel sea pressure public. Success area hold growth.\nPoint you determine every race at attention. Enough front national crime. Thus threat force opportunity house safe watch.",
+        "bio": "Professional do challenge respond. Pick structure throughout sister board shoulder.\nAdult charge be. Real check public easy. Night range church carry visit less because. Much less money fact."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
