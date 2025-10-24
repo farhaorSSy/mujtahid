@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Mendez",
+    "age": 70,
+    "address": {
+        "street": "Robinson Hills",
+        "city": "New Maryshire",
+        "state": "Connecticut",
+        "zip": "55134"
+    },
+    "contact": {
+        "phone": "380-418-5175",
+        "servicePhone": "800262014"
+    },
+    "birthday": "1955-04-05",
+    "ip": "116.197.165.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually purpose cup time ask. Meeting bad statement month.",
+        "bio": "Of soon century feeling month. Vote scientist or often choice. Among discussion smile pattern meeting someone reduce.\nStock director bring meeting. Clearly move go firm talk manage."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
